@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Series TV</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+    <h1 class="mb-4">Catálogo de Series</h1>
+
+    <div class="row">
+        
+        <div class="col-md-6">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Canal</th>
+                        <th>Temporadas</th>
+                    </tr>
+                </thead>
+                <tbody id="series-tbody"></tbody>
+            </table>
+            <p id="seasons-average" class="fw-bold text-secondary"></p>
+        </div>
+
+       
+        <div class="col-md-6" id="card-zone">
+            <div class="text-muted mt-3">
+                <p> Haz clic en una serie para ver su detalle.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="./main.js"></script>
+</body>
+</html>
